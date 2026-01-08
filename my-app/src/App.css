@@ -1,0 +1,121 @@
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.doctor-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  gap: 30px;
+  width:100%;
+  height:100%;
+}
+
+.token-card {
+  background: rgba(255,255,255,0.1);
+  padding: 30px 60px;
+  border-radius: 16px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.token-card p {
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+.token-card h2 {
+  font-size: 64px;
+  margin-top: 10px;
+  color: #38bdf8;
+}
+
+.next-btn {
+  padding: 14px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background: #38bdf8;
+  color: #0f172a;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.next-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(56,189,248,0.4);
+}
+.patient-container {
+  width: 100vw;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  gap: 25px;
+}
+
+.patient-container h1 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.token-box {
+  background: rgba(255,255,255,0.12);
+  padding: 35px 70px;
+  border-radius: 18px;
+  text-align: center;
+  backdrop-filter: blur(12px);
+}
+
+.token-box p {
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+.token-box h2 {
+  font-size: 72px;
+  margin-top: 10px;
+  color: #22d3ee;
+}
+
+.wait-text {
+  opacity: 0.7;
+  font-size: 16px;
+}
+.auth-box {
+  width: 320px;
+  padding: 30px;
+  background: #0f172a;
+  color: #fff;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-box input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.auth-box button {
+  padding: 10px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
